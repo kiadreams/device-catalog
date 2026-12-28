@@ -14,7 +14,7 @@
   - Создание контракта `IDeviceRepository(Protocol)` и реализации `InMemoryDeviceRepository` (`repository.py`).
 - [x] **Этап 3. Навигатор окон (`core/router.py`)**
   - Реализация `IRouter` и `WindowRouter` для управления `CTk` и модальными `CTkToplevel` (паттерн Coordinator).
-- [ ] **Этап 4. Логика представлений (`viewmodels/`)**
+- [x] **Этап 4. Логика представлений (`viewmodels/`)**
   - Реализация `MainViewModel` (список, фильтрация, удаление, вызов навигации).
   - Реализация `EditorViewModel` (валидация полей, сохранение).
 - [ ] **Этап 5. Интерфейс на CustomTkinter (`views/`)**
